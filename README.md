@@ -1,5 +1,13 @@
 # ClockfieldAstra63 — what does a vortex let a probe measure?
 
+## What survives cancellation?
+
+[FFT, polarity reversal and delayed probes](packets/SPLIT.md) · [Measured spectra](packets/spectrum.csv) · [Probe data](packets/delayed.csv)
+
+At κ = 1/3, a strong paired launch leaves 95.94% of the measured squared displacement below half the carrier frequency. Only 0.86% is near twice the carrier. A later weak probe changes mainly in timing. Freezing the speed law at its background profile removes nearly all of that timing effect. The field is still ringing, so this is a transient interaction.
+
+![Measured waveforms and timing fit](packets/split.png)
+
 ## Follow-up — can the waves feel the rotation?
 
 **Yes, in the curved-target extension.** Two weak pulses travelled along opposite semicircles with a common background speed profile. At κ = 1/3 they nearly cancelled at the opposite receiver. The paired squared signal divided by the sum of the two single-pulse squared signals was 0.00839 on the finer nonlinear grid. The flat control gave 1.99993 on the standard grid. Increasing the launch amplitude eroded the cancellation. No Dirac operator participates. The test uses an exact winding equilibrium on an annulus and does not model the June pinning well.

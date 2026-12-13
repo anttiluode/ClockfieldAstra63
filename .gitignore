@@ -6,3 +6,5 @@ packets/pulse
 packets/pulse.exe
 packets/preview.png
 packets/run.log
+packets/trace_*.npz
+packets/delay_*.npz
