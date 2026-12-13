@@ -1,5 +1,13 @@
 # ClockfieldAstra63 — what does a vortex let a probe measure?
 
+## Follow-up — can the waves feel the rotation?
+
+**Yes, in the curved-target extension.** Two weak pulses travelled along opposite semicircles with a common background speed profile. At κ = 1/3 they nearly cancelled at the opposite receiver. The paired squared signal divided by the sum of the two single-pulse squared signals was 0.00839 on the finer nonlinear grid. The flat control gave 1.99993 on the standard grid. Increasing the launch amplitude eroded the cancellation. No Dirac operator participates. The test uses an exact winding equilibrium on an annulus and does not model the June pinning well.
+
+[Wave experiment and derivation](packets/README.md) · [17 s linear replay](packets/interference.mp4) · [Nonlinear runs](packets/nonlinear.csv)
+
+## First experiment — which index does a whorl carry?
+
 **The June vortex has winding +1. Its nearest-neighbour force response has trivial rotational transport. A spinor line built from the same field gives disk index 0, while tangent transport on a sphere gives +1.** Changing only the rim can switch that integer without changing the core. This makes the old proposed equality between winding and index conditional on both the operator and its boundary.
 
 [Derivation and limitations](DERIVATION.md) · [Native-grid and gauge controls](controls.txt) · [Disk data](disk.csv) · [Geometry sweep](geometry.csv) · [Radial spectrum](radial/README.md)

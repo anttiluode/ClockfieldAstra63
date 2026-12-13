@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 field.npy
+packets/frames.npz
+packets/pulse
+packets/pulse.exe
+packets/preview.png
+packets/run.log
