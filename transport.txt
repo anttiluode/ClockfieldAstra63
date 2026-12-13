@@ -1,0 +1,4 @@
+Native nearest-neighbor block max relative error vs positive scalar identity 3.6602498809656936e-11
+Sphere mixed Hessian polar link error vs q=2 8.897017726212005e-16
+Wall index from native polar links 0
+Wall index from sphere polar links 1

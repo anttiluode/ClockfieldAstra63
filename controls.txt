@@ -1,0 +1,9 @@
+q, index, dense min abs eigenvalue: 1 0 0.01926178021720728
+q, index, dense min abs eigenvalue: 2 1 0.01791119600927417
+q, index, dense min abs eigenvalue: -2 -1 0.01791119600927962
+q, signed closest eigenvalue, mean radius, probability in wall strip |r-6.4|<1.6: 1.45 0.0025337773890760514 6.295285148900244 0.9628698615053191
+q, signed closest eigenvalue, mean radius, probability in wall strip |r-6.4|<1.6: 1.55 -0.001183656992625165 6.29527819054303 0.9628699111407099
+native grid q radius flux index 1 6.0 0.33333121061823834 0
+native grid q radius flux index 1 6.4 0.33333121061823834 0
+native grid q radius flux index 2 6.0 0.6666624212364766 1
+native grid q radius flux index 2 6.4 0.6666624212364766 1
